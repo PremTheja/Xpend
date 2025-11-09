@@ -1,0 +1,17 @@
+version: '3.8'
+services:
+  db:
+    image: mysql:8
+    container_name: xpend-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: rootpw
+      MYSQL_DATABASE: xpend_db
+      MYSQL_USER: xpend_user
+      MYSQL_PASSWORD: StrongPassword123
+    ports:
+      - "3306:3306"
+    volumes:
+      - xpend_db_data:/var/lib/mysql
+volumes:
+  xpend_db_data:
