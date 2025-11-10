@@ -31,3 +31,11 @@ build/
 
 ### VS Code ###
 .vscode/
+
+##docker ##
+/sudo mkdir -p /usr/local/bin
+sudo ln -sfn /Applications/Docker.app/Contents/Resources/bin/docker /usr/local/bin/docker
+sudo chmod +x /Applications/Docker.app/Contents/Resources/bin/docker
+hash -r/
+
+/docker exec -it xpend-mysql mysql -u root -p/
